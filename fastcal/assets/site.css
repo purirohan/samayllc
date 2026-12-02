@@ -43,12 +43,16 @@ kbd { font: inherit; }
 .btn.soon { background: rgba(248, 188, 91, 0.14); color: var(--gold); border: 1px solid rgba(248, 188, 91, 0.45); }
 
 .demo { margin-top: 48px; }
+.wrap { max-width: 980px; }
 .demo video {
   display: block; width: 100%; height: auto; border-radius: 16px;
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5); border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.feature { display: grid; grid-template-columns: 1fr 1.25fr; gap: 40px; align-items: center; margin-top: 88px; }
+.feature { display: grid; grid-template-columns: 1fr 1.45fr; gap: 40px; align-items: center; margin-top: 96px; }
+.feature video { display: block; width: 100%; height: auto; border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); border: 1px solid rgba(255, 255, 255, 0.08); }
+.feature:nth-of-type(odd) > div { order: 2; }
 .feature h2 { font-size: 28px; margin-bottom: 10px; }
 .feature img { display: block; width: 100%; height: auto; border-radius: 16px; }
 .feature img.tall { max-width: 360px; justify-self: center; }
@@ -72,10 +76,7 @@ kbd { font: inherit; }
 @media (max-width: 640px) {
   .btn { font-size: 16px; padding: 12px 20px; }
   .feature { grid-template-columns: 1fr; gap: 20px; margin-top: 64px; }
+  .feature:nth-of-type(odd) > div { order: 0; }
   .site-footer { flex-wrap: wrap; }
   .site-footer span { margin-left: 0; width: 100%; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .demo video { display: none; }
-  .demo { aspect-ratio: 820 / 600; background: url(demo-poster.jpg) center / cover no-repeat; border-radius: 16px; }
 }

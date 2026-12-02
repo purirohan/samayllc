@@ -6,15 +6,15 @@
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#12152A">
-  <title>FastCal — a fast menu bar calendar for Mac</title>
-  <meta name="description" content="A fast calendar in your Mac's menu bar. You can add events by typing them in plain English. $2.99, no subscription.">
+  <title>FastCal — a fast calendar for your Mac’s menu bar</title>
+  <meta name="description" content="See your day from any app with ⌃⌥D, add events by typing them in plain English, and never miss the start of a meeting. $2.99, no subscription.">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/site.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FastCal">
-  <meta property="og:title" content="FastCal — a fast menu bar calendar for Mac">
-  <meta property="og:description" content="A fast calendar in your Mac's menu bar. You can add events by typing them in plain English. $2.99.">
+  <meta property="og:title" content="FastCal — a fast calendar for your Mac’s menu bar">
+  <meta property="og:description" content="See your day from any app, add events by typing them in plain English, and never miss the start of a meeting. $2.99.">
   <meta property="og:image" content="https://samay.llc/fastcal/assets/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -30,14 +30,14 @@
 
   <main>
     <section class="hero wrap">
-      <h1>A fast calendar for your Mac’s menu bar.</h1>
-      <p class="lede">It opens instantly, lets you add events by typing them in plain English, and has a few handy extras. $2.99, no subscription.</p>
+      <h1>A fast calendar that lives in your Mac’s menu bar.</h1>
+      <p class="lede">Press <kbd>⌃⌥D</kbd> in any app to see your day, and add events by typing them the way you’d say them. It also keeps you on time for meetings and notices when you’re travelling. $2.99, no subscription.</p>
       <!-- When FastCal is live, replace the span with:
            <a class="btn" href="https://apps.apple.com/app/idXXXXXXXXXX">Mac App Store · $2.99</a> -->
       <span class="btn soon">Coming soon to the Mac App Store</span>
     </section>
 
-    <section class="demo wrap" aria-label="Adding an event">
+    <section class="demo wrap" aria-label="Adding an event by typing">
       <video autoplay muted loop playsinline preload="auto" poster="assets/demo-poster.jpg" width="820" height="600">
         <source src="assets/demo.mp4" type="video/mp4">
       </video>
@@ -45,26 +45,32 @@
 
     <section class="feature wrap">
       <div>
-        <h2>Meeting reminders</h2>
-        <p>Meetings with a video link get a Join button. A minute before a meeting with other people, a full-screen reminder comes up so it’s hard to miss. If that’s too much, you can switch it to a normal notification.</p>
+        <h2>Never miss the start of a meeting</h2>
+        <p>Your next meeting counts down in the menu bar. A minute before it starts, FastCal fills the screen with a big Join button, so it doesn’t slip by while you’re heads-down. Prefer something quieter? Switch to a notification.</p>
       </div>
-      <img src="assets/alert.jpg" alt="The full-screen reminder: Starts in 2 min, the meeting name, a Join Google Meet button and snooze options" width="932" height="572" loading="lazy">
+      <video autoplay muted loop playsinline preload="metadata" poster="assets/reminders-poster.jpg" width="820" height="600" aria-label="The menu bar counts down to a meeting, then a full-screen reminder appears and Join is clicked">
+        <source src="assets/reminders.mp4" type="video/mp4">
+      </video>
     </section>
 
     <section class="feature wrap">
       <div>
-        <h2>Trips</h2>
-        <p>If your calendar has a flight out and a flight back (or a hotel stay), FastCal outlines those days and tags them with the city. Flights booked for other people are left out.</p>
+        <h2>Trips, with no setup</h2>
+        <p>Add your flights the way you already do. Once there’s a flight out and one back, FastCal outlines the days you’re away and tags them with the city. Flights you book for other people are ignored.</p>
       </div>
-      <img src="assets/trips.jpg" alt="The week and month views with Wednesday to Sunday outlined in gold and tagged AUS" width="648" height="394" loading="lazy">
+      <video autoplay muted loop playsinline preload="metadata" poster="assets/trips-poster.jpg" width="820" height="600" aria-label="Typing the flight home, after which Wednesday to Sunday are outlined in gold and tagged AUS">
+        <source src="assets/trips.mp4" type="video/mp4">
+      </video>
     </section>
 
     <section class="feature wrap">
       <div>
-        <h2>Timeline view</h2>
-        <p>An optional layout where each event is as tall as it is long, which makes gaps and overlaps easy to see.</p>
+        <h2>See your day to scale</h2>
+        <p>Switch between a compact list and a timeline where each event is as tall as it is long, so gaps and double-bookings stand out.</p>
       </div>
-      <img class="tall" src="assets/timeline.jpg" alt="The timeline view: each event drawn to its length, with the current time marked" width="552" height="717" loading="lazy">
+      <video autoplay muted loop playsinline preload="metadata" poster="assets/timeline-poster.jpg" width="820" height="600" aria-label="The day switching between the ribbon list and the timeline">
+        <source src="assets/timeline.mp4" type="video/mp4">
+      </video>
     </section>
 
     <section class="price wrap">
@@ -79,5 +85,11 @@
     <a href="privacy.html">Privacy</a>
     <span>© 2026 Samay LLC</span>
   </footer>
+  <script>
+    // With Reduce Motion on, show each animation's still frame instead of playing it.
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('video').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.load(); });
+    }
+  </script>
 </body>
 </html>
