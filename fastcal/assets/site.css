@@ -32,7 +32,7 @@ kbd { font: inherit; }
 .site-header a:not(.brand) { color: var(--text-2); text-decoration: none; font-size: 16px; }
 
 .hero { text-align: center; padding-top: 56px; }
-.hero h1 { font-size: clamp(42px, 7vw, 68px); line-height: 1.05; }
+.hero h1 { font-size: clamp(36px, 5.6vw, 56px); line-height: 1.1; }
 .lede { max-width: 32em; margin: 20px auto 28px; font-size: clamp(18px, 2.3vw, 21px); }
 .lede strong { color: var(--text-1); }
 
@@ -48,11 +48,13 @@ kbd { font: inherit; }
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5); border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 64px; }
-.points h2 { font-size: 24px; margin-bottom: 6px; }
+.feature { display: grid; grid-template-columns: 1fr 1.25fr; gap: 40px; align-items: center; margin-top: 88px; }
+.feature h2 { font-size: 28px; margin-bottom: 10px; }
+.feature img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.feature img.tall { max-width: 360px; justify-self: center; }
 
 .price { text-align: center; margin-top: 80px; }
-.price .big { font: 700 clamp(40px, 6vw, 56px)/1.1 var(--serif); color: var(--text-1); }
+.price .big { font: 700 clamp(32px, 5vw, 44px)/1.1 var(--serif); color: var(--text-1); }
 .price p:not(.big) { margin: 10px 0 24px; }
 
 .site-footer { display: flex; gap: 24px; padding-top: 72px; padding-bottom: 48px; font-size: 15px; }
@@ -69,7 +71,7 @@ kbd { font: inherit; }
 
 @media (max-width: 640px) {
   .btn { font-size: 16px; padding: 12px 20px; }
-  .points { grid-template-columns: 1fr; gap: 24px; text-align: center; }
+  .feature { grid-template-columns: 1fr; gap: 20px; margin-top: 64px; }
   .site-footer { flex-wrap: wrap; }
   .site-footer span { margin-left: 0; width: 100%; }
 }
