@@ -7,139 +7,52 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#12152A">
   <title>FastCal Support</title>
-  <meta name="description" content="Help with FastCal, the menu bar calendar for Mac: getting started, calendar access, typing events, alerts and contact details.">
+  <meta name="description" content="Help with FastCal, the menu bar calendar for Mac.">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html">
-        <img src="assets/icon-256.png" alt="" width="28" height="28">
-        FastCal
-      </a>
-      <nav class="nav" aria-label="Site">
-        <a href="support.html" aria-current="page">Support</a>
-        <a href="privacy.html">Privacy</a>
-        <a class="hide-sm" href="/">Samay LLC</a>
-      </nav>
+      <a class="brand" href="index.html"><img src="assets/icon-256.png" alt="" width="28" height="28">FastCal</a>
+      <a href="support.html" aria-current="page">Support</a>
     </div>
   </header>
 
-  <main id="main" class="page">
-    <div class="wrap">
-      <h1>FastCal Support</h1>
-      <p class="lede">Answers to common questions. If yours isn’t here, email <a href="mailto:hello@samay.llc?subject=FastCal">hello@samay.llc</a> with your macOS version and what you were doing, and we’ll get back to you, usually within two working days.</p>
+  <main class="page wrap">
+    <h1>Support</h1>
+    <p>Email <a href="mailto:hello@samay.llc?subject=FastCal">hello@samay.llc</a> and we’ll get back to you, usually within two working days.</p>
 
-      <h2>Getting started</h2>
-      <details open>
-        <summary>Where is FastCal after I open it?</summary>
-        <p>In the menu bar at the top right of your screen: it’s the small calendar showing today’s date. Click it, or press <kbd>⌃⌥D</kbd> (Control-Option-D) from any app. FastCal doesn’t appear in the Dock.</p>
-      </details>
-      <details>
-        <summary>It says calendar access is turned off</summary>
-        <p>FastCal needs permission to read your calendars. Open <strong>System Settings → Privacy &amp; Security → Calendars</strong>, turn on FastCal and choose <strong>Full Access</strong>. FastCal shows your calendars the next time you open it.</p>
-      </details>
-      <details>
-        <summary>Some of my calendars are missing</summary>
-        <p>FastCal shows every calendar your Mac knows about. To add Google, Exchange or other accounts, open <strong>System Settings → Internet Accounts</strong> and turn on Calendars for that account. If a calendar is there but hidden, click the coloured dots at the bottom of FastCal and tick it.</p>
-      </details>
-      <details>
-        <summary>Can it open when I log in?</summary>
-        <p>Yes. Open FastCal’s Settings (<kbd>⌘,</kbd> while it’s open, or the <strong>⋯</strong> menu) and turn on <strong>Open FastCal at login</strong>.</p>
-      </details>
-      <details>
-        <summary>How do I change the keyboard shortcut?</summary>
-        <p>In Settings → General, click the shortcut next to <strong>Open FastCal from anywhere</strong> and press the keys you want. If another app already uses them, FastCal tells you.</p>
-      </details>
+    <h2>Where is FastCal?</h2>
+    <p>In the menu bar at the top right: the small calendar showing today’s date. Click it, or press <kbd>⌃⌥D</kbd> in any app.</p>
 
-      <h2>Adding events</h2>
-      <details open>
-        <summary>What can I type?</summary>
-        <p>Type the event the way you’d say it and check the preview before pressing Return. Some examples:</p>
-        <ul>
-          <li><code>Lunch with Brian tomorrow at 1pm</code>: a date and time</li>
-          <li><code>Standup at 9:30 for 15 min</code>: a length</li>
-          <li><code>Call with Sam friday 2-3pm</code>: a time range</li>
-          <li><code>Dentist Dec 3</code>: an all-day event (no time given)</li>
-          <li><code>Offsite dec 2-4</code>: several days</li>
-          <li><code>Dinner at 7 at Leyla</code>: a place, after “at”</li>
-          <li><code>Call with Sam 2pm PT</code>: another time zone, saved in yours</li>
-          <li><code>1:1 every monday at 10</code>: a repeating event</li>
-          <li><code>Review 4pm /work</code>: a calendar, by name</li>
-          <li><code>hold Acme intro tue 2pm, wed 10am</code>: tentative holds, one per time</li>
-        </ul>
-        <p>Times without am or pm are read as working hours: “at 9” is 9 AM and “at 3” is 3 PM. The <strong>⋯</strong> menu has <strong>What Can I Type?</strong> for the full list.</p>
-      </details>
-      <details>
-        <summary>Which calendar do new events go to?</summary>
-        <p>Your Mac’s default calendar, unless you pick one in Settings → General → New events, or type <code>/name</code> in the event (for example <code>/work</code>).</p>
-      </details>
-      <details>
-        <summary>Does FastCal send invitations?</summary>
-        <p>No. FastCal saves events to your calendar, and macOS doesn’t let apps send invitations from there. To invite people, press <kbd>⌘↩</kbd> (or the ↗ button) to finish the event in Google Calendar, or add guests in the Calendar app.</p>
-      </details>
-      <details>
-        <summary>How do I add a Zoom link?</summary>
-        <p>In Settings → Zoom, paste your personal meeting link (in Zoom: Meetings → Personal Room → copy the invite link). Then add <code>+zoom</code> to an event you type, or set Zoom as the default video call in Settings → General. Use the video button on an existing event to add it there.</p>
-      </details>
+    <h2>My calendars aren’t showing</h2>
+    <p>Allow access in System Settings → Privacy &amp; Security → Calendars. To add Google or Exchange, use System Settings → Internet Accounts.</p>
 
-      <h2>Meetings and alerts</h2>
-      <details>
-        <summary>Which meeting links does Join work with?</summary>
-        <p>Zoom, Google Meet, Microsoft Teams, Webex, FaceTime, Slack huddles, Whereby, GoTo Meeting, Amazon Chime, Jitsi, Around and Discord, found in the event’s location, notes or link. Zoom links open in the Zoom app if you have it.</p>
-      </details>
-      <details>
-        <summary>The full-screen alert is too much</summary>
-        <p>In Settings → Alerts you can change how early it appears, turn its sound off, or switch it off. Meetings with just you get an ordinary notification instead, which you can also turn off there.</p>
-      </details>
-      <details>
-        <summary>I’m not getting notifications</summary>
-        <p>Open <strong>System Settings → Notifications → FastCal</strong> and allow notifications. macOS asks the first time FastCal has something to show.</p>
-      </details>
+    <h2>What can I type?</h2>
+    <ul>
+      <li><code>Lunch with Sam tomorrow 1pm</code></li>
+      <li><code>Standup every weekday at 9:30 for 15 min</code></li>
+      <li><code>Call with Priya 2pm PT</code></li>
+      <li><code>Offsite dec 14-16</code></li>
+    </ul>
+    <p>The ⋯ menu → What Can I Type? has the full list.</p>
 
-      <h2>Trips</h2>
-      <details>
-        <summary>How does FastCal know I’m away?</summary>
-        <p>From travel already on your own calendars: a flight or train out and one back within ten days (like “Flight to Austin” … “Flight to New York”), or a hotel stay. Days away get a gold outline and a short tag like “AUS”.</p>
-      </details>
-      <details>
-        <summary>It thinks I’m away when I’m home</summary>
-        <p>Set your home city in Settings → General → Home. Left empty, FastCal works it out from where your trips start and end, or your time zone. To hide one wrong trip, click its tag and choose <strong>Not My Trip</strong>. You can also turn trips off there.</p>
-      </details>
+    <h2>Does it send invites?</h2>
+    <p>No, it saves events to your calendar. To invite people, press <kbd>⌘↩</kbd> to finish the event in Google Calendar.</p>
 
-      <h2>Purchases</h2>
-      <details>
-        <summary>Can I use it on my other Macs?</summary>
-        <p>Yes. FastCal is a one-time purchase on the Mac App Store, so you can install it on any Mac signed in with the same Apple Account at no extra cost.</p>
-      </details>
-      <details>
-        <summary>How do I get a refund?</summary>
-        <p>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-      </details>
+    <h2>Can I turn off the full-screen alert?</h2>
+    <p>Yes: Settings → Alerts.</p>
 
-      <h2>Contact</h2>
-      <p>Email <a href="mailto:hello@samay.llc?subject=FastCal">hello@samay.llc</a>. Please include your macOS version (Apple menu → About This Mac) and FastCal’s version (Settings → General).</p>
-      <p class="updated">FastCal is made by Samay LLC.</p>
-    </div>
+    <h2>Refunds</h2>
+    <p>Purchases go through Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <a class="brand" href="index.html">
-        <img src="assets/icon-256.png" alt="" width="24" height="24">
-        FastCal
-      </a>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="/">Samay LLC</a>
-      </nav>
-      <p class="copyright">© 2026 Samay LLC</p>
-    </div>
+  <footer class="site-footer wrap">
+    <a href="index.html">FastCal</a>
+    <a href="privacy.html">Privacy</a>
+    <span>© 2026 Samay LLC</span>
   </footer>
 </body>
 </html>
