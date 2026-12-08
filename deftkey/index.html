@@ -7,14 +7,15 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#111113">
   <title>DeftKey — Fast, accurate typing for iPhone</title>
-  <meta name="description" content="DeftKey is an iPhone keyboard with the layout you already know. Its autocorrect and predictions learn how you type, on your iPhone, so it gets more accurate the more you use it. Free during the beta.">
+  <meta name="description" content="The iPhone keyboard you know, with autocorrect that learns how you type. All on your iPhone. Free during the beta.">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site.css?v=2">
+  <script src="assets/highlights.js?v=2" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DeftKey">
   <meta property="og:title" content="DeftKey — Fast, accurate typing for iPhone">
-  <meta property="og:description" content="An iPhone keyboard with the layout you already know. Its autocorrect and predictions learn how you type, and that learning stays on your iPhone.">
+  <meta property="og:description" content="The iPhone keyboard you know, with autocorrect that learns how you type. All on your iPhone.">
   <meta property="og:image" content="https://samay.llc/deftkey/assets/icon-1024.png">
   <meta property="og:image:width" content="1024">
   <meta property="og:image:height" content="1024">
@@ -44,7 +45,7 @@
         <img class="app-icon" src="assets/icon-256.png" srcset="assets/icon-256.png 256w, assets/icon-1024.png 1024w" sizes="120px" alt="DeftKey app icon" width="120" height="120">
         <p class="app-name">DeftKey</p>
         <h1><span>Fast, accurate typing.</span> <span class="accent">Nothing new to learn.</span></h1>
-        <p class="lede">DeftKey is a keyboard for iPhone with the layout you already know. Its autocorrect and predictions learn how you type, right on your iPhone, so it gets more accurate the more you use it.</p>
+        <p class="lede">The iPhone keyboard you know, with autocorrect that learns how you type. All on your iPhone.</p>
         <div class="cta">
           <a class="btn" href="https://testflight.apple.com/join/gxfmeNEv">Join the beta on TestFlight</a>
           <p class="fine">For iPhone · iOS 17 or later · English · Free during the beta</p>
@@ -52,31 +53,142 @@
       </div>
     </section>
 
-    <section class="section" aria-labelledby="why">
+    <section class="section highlights" aria-labelledby="why">
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">Why DeftKey</p>
-          <h2 id="why">Fast and accurate, the way you already type</h2>
-          <p>You don’t have to change how you type. DeftKey learns how you type instead.</p>
+          <h2 id="why">The keyboard you know. Autocorrect that knows you.</h2>
         </div>
 
-        <ul class="steps">
-          <li class="card step">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></svg>
-            <h3>Fast, because it all runs on your iPhone</h3>
-            <p>Corrections and predictions are worked out inside the keyboard, on your iPhone. There’s no round trip to a server, so nothing waits on a connection, and it works the same offline.</p>
-          </li>
-          <li class="card step">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 11.5v1"/></svg>
-            <h3>More accurate as it learns you</h3>
-            <p>DeftKey learns the words you use, the words you put together, and where your thumbs land on each key. Its corrections and predictions use all of that. Keys you’re likely to hit next also get a slightly larger invisible edge, so near misses still land.</p>
-          </li>
-          <li class="card step">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M14 10h.01M17.5 10h.01M8 14h8"/></svg>
-            <h3>Nothing new to learn</h3>
-            <p>It has the same layout as the iPhone’s own keyboard, so every key is where you expect it. Your habits still work: double-tap space for a period, hold backspace to delete whole words, hold the globe key to switch keyboards.</p>
-          </li>
-        </ul>
+        <div class="hl">
+          <div class="hl-text">
+            <p class="hl-kicker">No lag</p>
+            <h3>Keeps up like the iPhone keyboard</h3>
+            <p>Third-party keyboards often lag, so people go back to Apple’s. DeftKey keeps up.</p>
+            <ul class="hl-points">
+              <li>Keys respond instantly; suggestions never hold you up</li>
+              <li>Looks like the iPhone keyboard, light and dark</li>
+              <li>Under 25 MB, works offline</li>
+              <li>Double-tap space, hold backspace: your habits still work</li>
+            </ul>
+          </div>
+          <div class="hl-visual" data-demo="fast" aria-hidden="true">
+            <div class="mock">
+              <div class="lane"><span class="lane-label deft">DeftKey</span><div class="field"><span class="ftext"></span><span class="caret"></span></div></div>
+              <div class="lane slow"><span class="lane-label">A keyboard that lags</span><div class="field"><span class="ftext"></span><span class="caret"></span></div></div>
+              <p class="lane-note">Same taps, both keyboards</p>
+              <div class="kb"><div class="bar"></div><div class="kb-keys"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hl flip">
+          <div class="hl-text">
+            <p class="hl-kicker">Autocorrect that learns you</p>
+            <h3>Tuned to how you type and swipe</h3>
+            <p>Fixes your typos, not the words you meant.</p>
+            <ul class="hl-points">
+              <li>Learns where your thumbs land and how you swipe</li>
+              <li>Knows your names and slang</li>
+              <li>One-minute typing test to start; keeps learning after</li>
+            </ul>
+          </div>
+          <div class="hl-visual" data-demo="learn" aria-hidden="true">
+            <div class="mock">
+              <div class="field"><span class="ftext"></span><span class="caret"></span></div>
+              <p class="tag"></p>
+              <div class="kb"><div class="bar"></div><div class="kb-keys"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hl">
+          <div class="hl-text">
+            <p class="hl-kicker">Swipe styles</p>
+            <h3>Pick how swiping feels</h3>
+            <p>Six styles, or just a trail.</p>
+            <ul class="hl-points">
+              <li>Haptics like real keys: a soft drop off one, a crisp catch on the next</li>
+              <li>Firmer going up a row</li>
+              <li>Backspace after a swipe: last letter or whole word</li>
+            </ul>
+          </div>
+          <div class="hl-visual" data-demo="swipe">
+            <div class="mock swipe">
+              <div class="chips" role="group" aria-label="Swipe styles">
+                <button class="chip" type="button" data-style="elastic" data-blurb="Nearby keys lean toward your finger. The one under it grows.">Elastic</button>
+                <button class="chip" type="button" data-style="keycaps" data-blurb="Keys sink under your finger and spring back.">Keycaps</button>
+                <button class="chip" type="button" data-style="bubble" data-blurb="Keys pop in as you roll over them.">Bubble Wrap</button>
+                <button class="chip" type="button" data-style="flex" data-blurb="One soft plate that dents under your finger.">Flex</button>
+                <button class="chip" type="button" data-style="raft" data-blurb="The whole keyboard tips toward your finger.">Raft</button>
+                <button class="chip" type="button" data-style="terrain" data-blurb="Keys rise in a hill that follows you.">Terrain</button>
+              </div>
+              <p class="swipe-word" aria-hidden="true">hello</p>
+              <canvas role="img" aria-label="A finger swipes the word hello across the keyboard in the chosen style"></canvas>
+              <p class="swipe-caption" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hl flip">
+          <div class="hl-text">
+            <p class="hl-kicker">Go back in time</p>
+            <h3>Autocorrect drifting? Roll it back.</h3>
+            <p>A monthly copy of what it’s learned, three months back.</p>
+            <ul class="hl-points">
+              <li>Restores your words and touch and swipe habits</li>
+              <li>Your fixes and imported words stay</li>
+              <li>Changed your mind? Undo.</li>
+            </ul>
+          </div>
+          <div class="hl-visual" data-demo="back" aria-hidden="true">
+            <div class="mock back">
+              <div class="kb"><div class="bar"></div></div>
+              <div class="tl-track">
+                <span class="tl-line"></span>
+                <span class="tl-node"><span class="dot"></span><span class="lbl">3 months ago</span></span>
+                <span class="tl-node"><span class="dot"></span><span class="lbl">2 months ago</span></span>
+                <span class="tl-node"><span class="dot"></span><span class="lbl">1 month ago</span></span>
+                <span class="tl-node now"><span class="dot"></span><span class="lbl">Now</span></span>
+                <span class="tl-ring"></span>
+              </div>
+              <div class="sheet">
+                <p class="sheet-title">Go back to what the keyboard had learned:</p>
+                <span class="opt">About a Month Ago</span>
+                <span class="opt">About 2 Months Ago</span>
+                <span class="opt">About 3 Months Ago</span>
+              </div>
+              <span class="undo">Undo Going Back</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hl">
+          <div class="hl-text">
+            <p class="hl-kicker">You’re in control</p>
+            <h3>Detailed control over autocorrect</h3>
+            <ul class="hl-points">
+              <li>Select a word: <strong>Learn</strong> or <strong>Never suggest</strong></li>
+              <li>Hold a suggestion to hide it</li>
+              <li>Undo a correction once, stop it for good</li>
+              <li>A switch for every feature</li>
+            </ul>
+          </div>
+          <div class="hl-visual" data-demo="control" aria-hidden="true">
+            <div class="mock control">
+              <div class="field"><span class="ftext"></span></div>
+              <div class="kb"><div class="bar"></div></div>
+              <p class="ctl-caption"></p>
+              <ul class="settings">
+                <li>Auto-Correction<span class="sw"></span></li>
+                <li>Auto-Capitalization<span class="sw"></span></li>
+                <li>Smart Punctuation<span class="sw"></span></li>
+                <li>Emoji Suggestions<span class="sw"></span></li>
+                <li>Adaptive Key Targets<span class="sw"></span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -85,28 +197,28 @@
         <div class="section-head">
           <p class="kicker">Getting started</p>
           <h2 id="setup">Set up in a few minutes</h2>
-          <p>The DeftKey app walks you through three steps. You can come back to any of them later.</p>
+          <p>Three steps in the app. Redo any of them later.</p>
         </div>
 
         <ol class="steps">
           <li class="card step">
             <span class="step-num" aria-hidden="true">1</span>
             <h3>Add the keyboard</h3>
-            <p>Turn on DeftKey in Settings, then hold the globe key in any app and pick it. It doesn’t need Full Access.</p>
+            <p>Turn it on in Settings, then pick it with the globe key. No Full Access needed.</p>
           </li>
           <li class="card step">
             <span class="step-num" aria-hidden="true">2</span>
             <h3>Tune it to your thumbs</h3>
-            <p>A one-minute typing test, plus a few swiped words, shows DeftKey where your thumbs land on each key and how you swipe. Tune it again whenever you like.</p>
+            <p>A one-minute typing test and a few swipes. Retune anytime.</p>
           </li>
           <li class="card step">
             <span class="step-num" aria-hidden="true">3</span>
             <h3>Teach it your words</h3>
-            <p>Optional. Import chats and sent mail so it knows the names, slang and phrasing you use. <a href="#words">How imports work</a></p>
+            <p>Optional. Import chats and sent mail. <a href="#words">How imports work</a></p>
           </li>
         </ol>
 
-        <p class="after-steps">Want to try it first? The <strong>Try it</strong> screen in the app has the keyboard built in, so you can type with it before you set anything up.</p>
+        <p class="after-steps">Or type with it first on the app’s <strong>Try it</strong> screen.</p>
       </div>
     </section>
 
@@ -114,39 +226,39 @@
       <div class="wrap">
         <div class="section-head">
           <p class="kicker">Also in DeftKey</p>
-          <h2 id="features">Swiping, fixes and the details</h2>
+          <h2 id="features">The details</h2>
         </div>
 
         <ul class="features">
           <li>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 16.5c2.5-5 5-7.5 8-4s5.5 1 9-5"/></svg>
-            <h3>Swipe typing</h3>
-            <p>Slide from letter to letter without lifting your finger to type a word. Backspace right after a swipe removes the last letter, or the whole word if you prefer.</p>
-          </li>
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 3.5v8a6.5 6.5 0 0 0 13 0v-8"/><path d="M9.5 3.5v8a2.5 2.5 0 0 0 5 0v-8"/><path d="M5.5 7.5h4M14.5 7.5h4"/></svg>
-            <h3>Magnetic Keys</h3>
-            <p>While you swipe, the keys near your finger lean toward it, as if held on rubber bands, and the key under your finger grows. You can turn it off.</p>
-          </li>
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>
-            <h3>Fix Autocorrections</h3>
-            <p>Backspace right after an autocorrection to undo it, then tap “Stop correcting” so it doesn’t happen again. In the app, Fix Autocorrections lists recent ones, so you can keep a word as you typed it or change what it becomes. The list needs Full Access.</p>
-          </li>
-          <li>
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
             <h3>No more “weather.tomorrow”</h3>
-            <p>In Safari’s address bar and search boxes, the iPhone puts a “.” key next to a shorter space bar. DeftKey counts a tap on its space-bar side as a space, and fixes “weather.tomorrow” to “weather tomorrow” as you keep typing. Web addresses keep their dot.</p>
+            <p>Safari squeezes a “.” beside the space bar. Near-misses count as space; web addresses keep their dot.</p>
           </li>
           <li>
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0M9 9.5h.01M15 9.5h.01"/></svg>
             <h3>Emoji suggestions</h3>
-            <p>A matching emoji, like 🍕 for “pizza”, shows at the right of the suggestions.</p>
+            <p>🍕 for “pizza”, right in the suggestions.</p>
           </li>
           <li>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6"/><path d="M3 3.5V8h4.5"/><path d="M12 8v4l3 2"/></svg>
-            <h3>Go back to an earlier copy</h3>
-            <p>Once a month, DeftKey keeps a copy of what it has learned, for the last three months. If suggestions ever feel off, go back to one in the app. You can undo that too.</p>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>
+            <h3>Fix Autocorrections</h3>
+            <p>Backspace right after a correction undoes it. The app lists recent ones to keep or change (needs Full Access).</p>
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>
+            <h3>Quick settings</h3>
+            <p>Tap the logo above the keys to flip features. Hold it to open DeftKey.</p>
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M14 10h.01M17.5 10h.01M8 14h8"/></svg>
+            <h3>Number row</h3>
+            <p>Numbers above the letters. No switching to 123.</p>
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15M17 4.5v15M3.5 9v6M20.5 9v6M12 7.5v9"/></svg>
+            <h3>Haptics and key clicks</h3>
+            <p>A tap and a click on each key, like the iPhone. Clicks follow your Sound setting.</p>
           </li>
         </ul>
       </div>
@@ -157,42 +269,42 @@
         <div class="section-head">
           <p class="kicker">Teach it your words</p>
           <h2 id="words">Learns your names and slang</h2>
-          <p>DeftKey can learn the names, slang and phrasing you use from messages you sent. It reads them once, on your iPhone, and keeps only counts of which words you use and in what order, never the messages. This is optional.</p>
+          <p>Optional. Reads messages you sent, once, on your iPhone. Keeps word counts, never the messages.</p>
         </div>
 
         <ul class="sources">
           <li class="card">
             <h3>WhatsApp chats</h3>
-            <p>In a chat, tap its name, then <span class="path">Export Chat › Without Media</span>, and pick DeftKey in the share sheet. DeftKey asks which name is you and uses only your messages.</p>
+            <p>Chat name › <span class="path">Export Chat › Without Media</span> › DeftKey. Only your messages are used.</p>
           </li>
           <li class="card">
             <h3>Text files</h3>
-            <p>Any .txt of your own writing, like notes or drafts. Choose it in the app.</p>
+            <p>Any .txt of your own writing.</p>
           </li>
           <li class="card">
             <h3>Gmail</h3>
-            <p>Your sent mail, downloaded straight from Google to your iPhone. <a href="#gmail">How DeftKey uses your Google data</a></p>
+            <p>Your sent mail, straight from Google to your iPhone. <a href="#gmail">How DeftKey uses your Google data</a></p>
           </li>
           <li class="card">
             <h3>Contact names</h3>
-            <p>iOS gives keyboards your contacts’ names, so DeftKey won’t “correct” them. DeftKey doesn’t ask for access to your Contacts.</p>
+            <p>iOS shares them with keyboards, so they won’t get “corrected”. No Contacts permission.</p>
           </li>
         </ul>
 
         <div class="card data-use" id="gmail">
           <h3>How Gmail import uses your Google data</h3>
-          <p>Gmail import is optional. It runs only in the DeftKey app, and only when you tap <strong>Import from Gmail</strong>.</p>
+          <p>Optional. Runs only in the DeftKey app, only when you tap <strong>Import from Gmail</strong>.</p>
           <ul>
-            <li>DeftKey asks Google for read-only access to your Gmail. It can’t send, change or delete mail.</li>
-            <li>It reads only your <strong>sent</strong> messages: up to the 2,000 most recent on the first import, and only newer ones after that.</li>
-            <li>Messages are downloaded straight from Google to your iPhone. They never pass through a server of ours. We don’t run any.</li>
-            <li>On your iPhone, DeftKey counts which words you use and in what order, and notes the names of people you write to so those names come up first. It keeps only those counts. The messages themselves aren’t kept.</li>
-            <li>When the import finishes, DeftKey revokes its access to your Google account. It doesn’t stay signed in.</li>
+            <li>Read-only access: it can’t send, change or delete mail.</li>
+            <li>Only your <strong>sent</strong> messages: up to the 2,000 most recent the first time, then only newer ones.</li>
+            <li>Downloaded straight from Google to your iPhone. No server of ours in between; we don’t run any.</li>
+            <li>On your iPhone, it counts which words you use and in what order, and notes who you write to so their names come up first. Only those counts are kept, not the messages.</li>
+            <li>When the import finishes, DeftKey revokes its Google access.</li>
             <li>Nothing from your Gmail is sent to us or anyone else, used for ads, or read by people.</li>
-            <li>You can delete the imported word counts at any time in the app, under <span class="path">Teach it your words</span>.</li>
+            <li>Delete the imported counts anytime under <span class="path">Teach it your words</span>.</li>
           </ul>
           <p class="fine">DeftKey’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The details are in the <a href="privacy.html">privacy policy</a>.</p>
-          <p class="fine">During the beta, Gmail import works only for Google accounts that have been added as testers. Anyone can import a Google Takeout export of their mail instead. <a href="support.html#takeout">See how</a></p>
+          <p class="fine">During the beta, Gmail import works only for Google accounts added as testers. Anyone can import a Google Takeout export instead. <a href="support.html#takeout">See how</a></p>
         </div>
       </div>
     </section>
@@ -202,25 +314,25 @@
         <div class="section-head">
           <p class="kicker">Privacy</p>
           <h2 id="privacy">Stays on your iPhone</h2>
-          <p>Everything DeftKey learns about how you type stays on your iPhone. There are no servers, no analytics and no ads, and we never see what you type.</p>
+          <p>No servers, no analytics, no ads. We never see what you type.</p>
         </div>
 
         <ul class="checks">
           <li class="card">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-            <span><strong>The keyboard has no network code</strong>It can’t send what you type anywhere. The DeftKey app goes online only when you import from Gmail.</span>
+            <span><strong>The keyboard has no network code</strong>It can’t send what you type anywhere. The app goes online only for Gmail import.</span>
           </li>
           <li class="card">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-            <span><strong>No account, no analytics, no ads</strong>There’s nothing to sign up for, and nothing about how you use DeftKey is collected.</span>
+            <span><strong>No account, no analytics, no ads</strong>Nothing to sign up for. Nothing collected.</span>
           </li>
           <li class="card">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-            <span><strong>Full Access is optional</strong>DeftKey works fully without it. Turned on, it lets the keyboard play haptics on some iOS versions and share recent autocorrections with the DeftKey app. Nothing leaves your iPhone either way.</span>
+            <span><strong>Full Access is optional</strong>Works fully without it. On, it adds haptics on some iOS versions and the recent-corrections list. Nothing leaves your iPhone either way.</span>
           </li>
           <li class="card">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-            <span><strong>Never sees your passwords</strong>iOS always switches to the system keyboard in password and phone-number fields.</span>
+            <span><strong>Never sees your passwords</strong>iOS switches to its own keyboard in password and phone-number fields.</span>
           </li>
         </ul>
 
@@ -233,7 +345,7 @@
         <div class="section-head center">
           <p class="kicker">Beta</p>
           <h2 id="beta">Try DeftKey on TestFlight</h2>
-          <p>DeftKey is in beta and free to use during the beta. Install Apple’s TestFlight app, then open the invite on your iPhone.</p>
+          <p>Free during the beta. Install TestFlight, then open the invite on your iPhone.</p>
         </div>
 
         <div class="bottom-cta">
