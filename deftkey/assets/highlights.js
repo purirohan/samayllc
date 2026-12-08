@@ -87,39 +87,32 @@
   /* ---------- 1. No lag: the same taps, DeftKey beside a keyboard that lags ---------- */
 
   function demoFast(root) {
-    const [fast, slow] = [...root.querySelectorAll('.lane .ftext')];
-    const keys = keyboard($('.kb-keys', root)), b = bar($('.bar', root));
+    const text = $('.ftext', root), keys = keyboard($('.kb-keys', root)), b = bar($('.bar', root));
     const line = [
       ['On', ['I', 'On', 'Be']], ['my', ['my', 'the', 'it']], ['way,', ['way', 'own', 'phone']],
       ['save', ['save', 'see', 'grab']], ['me', ['me', 'us', 'a']], ['a', ['a', 'the', 'my']],
       ['seat', ['seat', 'spot', 'plate']],
     ];
-    const all = line.map(w => w[0]).join(' ');
-    if (reduce) { fast.textContent = all; slow.textContent = all.slice(0, 12); b.words(['🙏', 'thanks', 'please']); return; }
-    // The laggy one shows each letter ~0.4 s late, and only redraws in clumps.
-    let due = '', ticker = 0;
-    const draw = () => { slow.textContent += due; due = ''; ticker = 0; };
-    const later = c => setTimeout(() => { due += c; ticker ||= setTimeout(draw, 190 + Math.random() * 150); }, 420);
+    if (reduce) { text.textContent = line.map(w => w[0]).join(' '); b.words(['🙏', 'thanks', 'please']); return; }
     whileVisible(root, async sleep => {
-      fast.textContent = slow.textContent = ''; due = '';
+      text.textContent = '';
       b.words(['I', 'The', 'On']);
       await sleep(700);
       for (const [w, sug] of line) {
         for (let i = 0; i < w.length; i++) {
-          const c = w[i];
-          press(keys[c.toLowerCase()]);
-          fast.textContent += c; later(c);
+          press(keys[w[i].toLowerCase()]);
+          text.textContent += w[i];
           const part = w.slice(0, i + 1).replace(',', '');
           b.words(i === 0 ? sug : [part === sug[1] ? sug[0] : part, sug[1], sug[2]]);
-          await sleep(90 + Math.random() * 50);
+          await sleep(65 + Math.random() * 45);
         }
         press(keys[' ']);
-        fast.textContent += ' '; later(' ');
+        text.textContent += ' ';
         b.words(['the', 'a', 'and']);
-        await sleep(130);
+        await sleep(110);
       }
       b.words(['🙏', 'thanks', 'please']);
-      await sleep(3100);
+      await sleep(2600);
     });
   }
 
@@ -137,13 +130,21 @@
       { t: 'plan', sug: ['plan', 'plans', 'place'], tag: 'Tuned to where your thumbs land' },
     ];
     const showTag = s => { tag.textContent = s; tag.classList.add('on'); };
-    // Where this thumb lands: a little low and to the right of each key's center.
+    // Where this thumb lands: low and to the right of each key's center. The key's target
+    // (lime outline) slides over to meet it.
+    const targets = new Map();
     const dot = k => {
       const d = el('span', 'tapdot');
-      d.style.left = k.offsetLeft + k.offsetWidth * (0.62 + (Math.random() - 0.5) * 0.3) + 'px';
-      d.style.top = k.offsetTop + k.offsetHeight * (0.66 + (Math.random() - 0.5) * 0.3) + 'px';
+      d.style.left = k.offsetLeft + k.offsetWidth * (0.7 + (Math.random() - 0.5) * 0.25) + 'px';
+      d.style.top = k.offsetTop + k.offsetHeight * (0.72 + (Math.random() - 0.5) * 0.25) + 'px';
       dots.append(d);
       setTimeout(() => d.remove(), 6000);
+      targets.get(k)?.remove();
+      const g = el('span', 'ktarget');
+      g.style.cssText = `left:${k.offsetLeft + k.offsetWidth * 0.22}px;top:${k.offsetTop + k.offsetHeight * 0.24}px;width:${k.offsetWidth}px;height:${k.offsetHeight}px`;
+      dots.prepend(g);
+      targets.set(k, g);
+      setTimeout(() => { g.remove(); targets.delete(k); }, 6000);
     };
     if (reduce) {
       text.innerHTML = 'omw, tell <span class="w fixed">Siobhan</span> <span class="w fixed">the</span> plan';
@@ -558,19 +559,6 @@
       b.action([{ text: 'Got it. DeftKey learned “Nopalito”.', note: true }]);
       await sleep(2000);
 
-      // Undo a correction → Stop correcting
-      say('Undo once, stop it for good');
-      text.innerHTML = 'I’m <span class="w fixed">going</span> be late';
-      b.words(['to', 'a', 'and']);
-      await sleep(1300);
-      text.innerHTML = 'I’m gonna be late';
-      btns = b.action([{ text: 'Stop correcting “gonna”' }]);
-      await sleep(1300);
-      tap(root, btns[0]);
-      await sleep(250);
-      b.action([{ text: 'Got it. “gonna” stays as typed.', note: true }]);
-      await sleep(2000);
-
       // Hold a suggestion → Never suggest
       say('Hold a suggestion to hide it');
       text.innerHTML = 'What the duck';
@@ -586,6 +574,10 @@
       await sleep(2200);
     });
   }
+
+  // 1% of each keyboard's width, for its key sizes.
+  const sizer = new ResizeObserver(es => es.forEach(e => e.target.style.setProperty('--u', e.contentRect.width / 100 + 'px')));
+  document.querySelectorAll('.kb').forEach(kb => sizer.observe(kb));
 
   const demos = { fast: demoFast, learn: demoLearn, swipe: demoSwipe, back: demoBack, control: demoControl };
   document.querySelectorAll('[data-demo]').forEach(r => demos[r.dataset.demo]?.(r));
