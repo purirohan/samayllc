@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#111113">
   <title>Support — DeftKey</title>
-  <meta name="description" content="Help with DeftKey: turning on the keyboard, what Full Access does, importing Gmail or a Google Takeout export, and resetting what it learned.">
+  <meta name="description" content="Help with DeftKey: turning on the keyboard, what Full Access does, importing your sent mail and WhatsApp chats, and erasing what it learned.">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/site.css">
@@ -66,8 +66,8 @@
 
           <div class="card qa" id="full-access">
             <h3>What does “Allow Full Access” do? Do I need it?</h3>
-            <p>You don’t need it. DeftKey works fully without Full Access, and the keyboard has no network code either way.</p>
-            <p>If you turn it on, the keyboard can play haptics on some iOS versions and share what it learns while you type with the DeftKey app on the same iPhone, so <span class="path">Fix Autocorrections</span> can list your recent autocorrections. Full Access isn’t used to send anything off your iPhone.</p>
+            <p>You don’t need it to type, autocorrect or swipe. Apple requires it for haptic feedback, and for opening the DeftKey app from the keyboard.</p>
+            <p>It also lets the keyboard share what it learns with the DeftKey app on the same iPhone, so <span class="path">Autocorrections</span> can list your recent ones. iOS warns that keyboards with Full Access could send what you type to their developer. DeftKey can’t: it has no internet code.</p>
             <p>To turn it on, go to <span class="path">Settings › General › Keyboard › Keyboards › DeftKey</span> and switch on <span class="path">Allow Full Access</span>. There’s more in the <a href="privacy.html#full-access">privacy policy</a>.</p>
           </div>
         </section>
@@ -78,13 +78,13 @@
           <div class="card qa" id="fix-autocorrections">
             <h3>Autocorrect keeps changing a word I meant</h3>
             <p>Backspace right after the correction to undo it, then tap <span class="path">Stop correcting</span> above the keys. DeftKey won’t make that correction again.</p>
-            <p>In the DeftKey app, <span class="path">Fix Autocorrections</span> lists recent autocorrections. Tap one to keep the word as you typed it or change what it becomes. The list only fills in with Full Access on. Without it, you can still tap <span class="path">Add a Fix</span> and type the word yourself.</p>
+            <p>In the DeftKey app, <span class="path">Autocorrections</span> lists recent autocorrections. Tap one to keep the word as you typed it or change what it becomes. The list only fills in with Full Access on. Without it, you can still tap <span class="path">Add a Fix</span> and type the word yourself.</p>
           </div>
 
           <div class="card qa" id="feel-off">
             <h3>Suggestions feel worse than before</h3>
-            <p>Once a month, DeftKey keeps a copy of what it has learned on your iPhone, for the last three months. In the app, under <span class="path">If suggestions feel off</span>, tap <span class="path">Go Back to an Earlier Copy</span> and choose about one, two or three months ago. You can undo it for a week afterwards. Your autocorrect fixes and imported words stay as they are.</p>
-            <p>The first copy is made after a month of typing.</p>
+            <p>Once a month, DeftKey keeps a backup of what it has learned on your iPhone, for the last three months. In the app, open <span class="path">More Settings</span> and, under <span class="path">Backups</span>, tap <span class="path">Go Back to an Earlier Backup</span> and choose one. You can undo it for a week afterwards. Your autocorrect fixes and imported words stay as they are.</p>
+            <p>The first backup is made after a month of typing.</p>
           </div>
         </section>
 
@@ -92,19 +92,18 @@
           <h2 id="g-import">Gmail and other imports</h2>
 
           <div class="card qa" id="gmail-beta">
-            <h3>Gmail import says “Access blocked”</h3>
-            <p>During the beta, <span class="path">Import from Gmail</span> works only for Google accounts that have been added as testers. Other accounts see Google’s “Access blocked” page.</p>
-            <p>Anyone can import their sent mail with a Google Takeout export instead. See the next answer.</p>
+            <h3>Where did Gmail sign-in go?</h3>
+            <p>It’s gone from build 11. Google doesn’t allow keyboards to connect to Gmail, and without it DeftKey never needs to go online. You can still import your sent mail with Google Takeout. See the next answer.</p>
           </div>
 
           <div class="card qa" id="takeout">
             <h3>Import your Gmail with Google Takeout</h3>
-            <p>This works with any Google account, and DeftKey never connects to Google.</p>
+            <p>This works with any Google account. Google makes a copy of your sent mail, and DeftKey never signs in to your account.</p>
             <ol>
               <li>Open <a href="https://takeout.google.com/settings/takeout/custom/gmail">Google Takeout for Gmail</a> and sign in. Mail is already selected.</li>
-              <li>Under <span class="path">All Mail data included</span>, keep only <span class="path">Sent</span>, then create the export.</li>
-              <li>When Google emails you that the export is ready, download the .zip to your iPhone.</li>
-              <li>In the DeftKey app, open <span class="path">Teach it your words</span>, tap <span class="path">Choose a file…</span> and pick the .zip.</li>
+              <li>Tap <span class="path">All Mail data included</span> and keep only <span class="path">Sent</span>. Then tap <span class="path">Next step</span> and <span class="path">Create export</span>.</li>
+              <li>Google emails you a link, sometimes hours later. Download the .zip to your iPhone.</li>
+              <li>In the DeftKey app, open <span class="path">Learn Your Words</span>, tap <span class="path">Choose the .zip</span> and pick it.</li>
             </ol>
             <p>Only mail you sent is used. DeftKey reads it once, on your iPhone, and keeps only word counts, never the messages.</p>
           </div>
@@ -120,17 +119,17 @@
           <h2 id="g-data">Your data</h2>
 
           <div class="card qa" id="reset">
-            <h3>How do I reset what DeftKey learned?</h3>
+            <h3>How do I erase what DeftKey learned?</h3>
             <ul>
-              <li>In the DeftKey app, tap <span class="path">Reset What the Keyboard Learned</span>. It clears the words it learned while you typed, its touch adjustments and its monthly copies. The keyboard applies the reset the next time it comes up.</li>
-              <li>A reset keeps your autocorrect fixes and imported words. To delete imported words, open <span class="path">Teach it your words</span> and tap <span class="path">Delete all imported data</span>. To remove a fix, open <span class="path">Fix Autocorrections</span> and swipe left on it.</li>
+              <li>In the DeftKey app, open <span class="path">More Settings</span> and tap <span class="path">Erase Everything It Learned</span>. It clears the words it learned while you typed, how your thumbs land, and the backups. The keyboard does this the next time it comes up.</li>
+              <li>Your autocorrect fixes and imported words stay. To delete imported words, open <span class="path">Learn Your Words</span> and tap <span class="path">Delete All Imported Words</span>. To remove a fix, open <span class="path">Autocorrections</span> and swipe left on it.</li>
               <li>To remove everything at once, delete the DeftKey app.</li>
             </ul>
           </div>
 
           <div class="card qa" id="storage">
             <h3>Where is my data stored?</h3>
-            <p>Only on your iPhone. DeftKey has no servers, and nothing you type or import is sent to us. The <a href="privacy.html">privacy policy</a> has the details.</p>
+            <p>Only on your iPhone, and in your own iPhone backups. DeftKey never goes online, so nothing you type or import is sent to us. The <a href="privacy.html">privacy policy</a> has the details.</p>
           </div>
         </section>
       </div>

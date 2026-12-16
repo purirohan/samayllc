@@ -63,7 +63,7 @@
         <div class="hl">
           <div class="hl-text">
             <h3>Lightning fast</h3>
-            <p>Less than 25 MB, and works offline.</p>
+            <p>Every word is worked out on your iPhone, so there’s no internet to wait for.</p>
           </div>
           <div class="hl-visual" data-demo="fast" aria-hidden="true">
             <div class="mock">
@@ -76,7 +76,10 @@
         <div class="hl flip">
           <div class="hl-text">
             <h3>Amazing autocorrect</h3>
-            <p>Tuned to how you type and swipe.</p>
+            <p>Tuned to how you type and swipe. On iOS 18 or later, a small language model on your iPhone also looks at the words around a typo to find the one you meant.</p>
+            <ul class="hl-points">
+              <li>One thumb has to stretch? Bring the keys on that side closer</li>
+            </ul>
           </div>
           <div class="hl-visual" data-demo="learn" aria-hidden="true">
             <div class="mock">
@@ -94,6 +97,7 @@
             <ul class="hl-points">
               <li>Haptics like real keys: a soft drop off one, a crisp catch on the next</li>
               <li>Backspace after a swipe: last letter or whole word</li>
+              <li>Slide left from delete to highlight text</li>
             </ul>
           </div>
           <div class="hl-visual" data-demo="swipe">
@@ -133,7 +137,7 @@
                 <span class="tl-ring"></span>
               </div>
               <div class="sheet">
-                <p class="sheet-title">Go back to what the keyboard had learned:</p>
+                <p class="sheet-title">Go back to what DeftKey knew on:</p>
                 <span class="opt">About a Month Ago</span>
                 <span class="opt">About 2 Months Ago</span>
                 <span class="opt">About 3 Months Ago</span>
@@ -161,7 +165,7 @@
                 <li>Auto-Capitalization<span class="sw"></span></li>
                 <li>Smart Punctuation<span class="sw"></span></li>
                 <li>Emoji Suggestions<span class="sw"></span></li>
-                <li>Adaptive Key Targets<span class="sw"></span></li>
+                <li>Favor Likely Letters<span class="sw"></span></li>
               </ul>
             </div>
           </div>
@@ -188,7 +192,7 @@
           </li>
           <li class="card">
             <h3>Gmail</h3>
-            <p>Your sent mail, straight from Google to your iPhone. <a href="#gmail">How DeftKey uses your Google data</a></p>
+            <p>Google makes a copy of your sent mail. You pick that file in DeftKey, which never signs in to your account. <a href="support.html#takeout">See how</a></p>
           </li>
           <li class="card">
             <h3>Contact names</h3>
@@ -196,21 +200,6 @@
           </li>
         </ul>
 
-        <div class="card data-use" id="gmail">
-          <h3>How Gmail import uses your Google data</h3>
-          <p>Optional. Runs only in the DeftKey app, only when you tap <strong>Import from Gmail</strong>.</p>
-          <ul>
-            <li>Read-only access: it can’t send, change or delete mail.</li>
-            <li>Only your <strong>sent</strong> messages: up to the 2,000 most recent the first time, then only newer ones.</li>
-            <li>Downloaded straight from Google to your iPhone. No server of ours in between; we don’t run any.</li>
-            <li>On your iPhone, it counts which words you use and in what order, and notes who you write to so their names come up first. Only those counts are kept, not the messages.</li>
-            <li>When the import finishes, DeftKey revokes its Google access.</li>
-            <li>Nothing from your Gmail is sent to us or anyone else, used for ads, or read by people.</li>
-            <li>Delete the imported counts anytime under <span class="path">Teach it your words</span>.</li>
-          </ul>
-          <p class="fine">DeftKey’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The details are in the <a href="privacy.html">privacy policy</a>.</p>
-          <p class="fine">During the beta, Gmail import works only for Google accounts added as testers. Anyone can import a Google Takeout export instead. <a href="support.html#takeout">See how</a></p>
-        </div>
       </div>
     </section>
 
@@ -219,13 +208,13 @@
         <div class="section-head">
           <p class="kicker">Privacy</p>
           <h2 id="privacy">Stays on your iPhone</h2>
-          <p>No servers, no analytics, no ads. We never see what you type.</p>
+          <p>DeftKey never goes online. We never see what you type.</p>
         </div>
 
         <ul class="checks">
           <li class="card">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-            <span><strong>The keyboard has no network code</strong>It can’t send what you type anywhere. The app goes online only for Gmail import.</span>
+            <span><strong>No internet code</strong>Not in the keyboard, and not in the app. Check it yourself with App Privacy Report in Settings.</span>
           </li>
           <li class="card">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
@@ -233,15 +222,16 @@
           </li>
           <li class="card">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-            <span><strong>Full Access is optional</strong>Works fully without it. On, it adds haptics on some iOS versions and the recent-corrections list. Nothing leaves your iPhone either way.</span>
+            <span><strong>Full Access is optional</strong>Typing, autocorrect and swiping work without it. Apple requires it for haptics, and for opening the app from the keyboard.</span>
           </li>
           <li class="card">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-            <span><strong>Never sees your passwords</strong>iOS switches to its own keyboard in password and phone-number fields.</span>
+            <span><strong>Forgets what’s private</strong>Words you type on web pages, in address bars or in search boxes are never saved. For passwords, iOS switches to its own keyboard.</span>
           </li>
         </ul>
 
         <p class="more-link"><a href="privacy.html">Read the privacy policy</a></p>
+        <p class="fine">True from build 11 of the beta. <a href="privacy.html#earlier-betas">What earlier builds did</a></p>
       </div>
     </section>
 

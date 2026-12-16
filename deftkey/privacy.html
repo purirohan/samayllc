@@ -7,14 +7,14 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#111113">
   <title>Privacy Policy — DeftKey</title>
-  <meta name="description" content="DeftKey is an iPhone keyboard. Everything it learns about how you type stays on your iPhone. No servers, no analytics, and we never see what you type.">
+  <meta name="description" content="DeftKey is an iPhone keyboard that never goes online. What you type stays on your iPhone. No servers, no analytics, and we never see what you type.">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/site.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DeftKey">
   <meta property="og:title" content="DeftKey Privacy Policy">
-  <meta property="og:description" content="Everything DeftKey learns about how you type stays on your iPhone. No servers, no analytics, and we never see what you type.">
+  <meta property="og:description" content="DeftKey never goes online. What you type stays on your iPhone. No servers, no analytics, and we never see what you type.">
   <meta property="og:image" content="https://samay.llc/deftkey/assets/icon-1024.png">
   <meta property="og:image:width" content="1024">
   <meta property="og:image:height" content="1024">
@@ -43,11 +43,13 @@
       <article class="page prose">
         <div class="page-head">
           <h1>DeftKey Privacy Policy</h1>
-          <p class="updated"><strong>Last updated: December 8, 2026</strong></p>
+          <p class="updated"><strong>Last updated: December 16, 2026</strong></p>
         </div>
 
         <section class="card summary" aria-label="Summary">
-          <p>DeftKey is an iPhone keyboard. Everything it learns about how you type stays on your iPhone. We don’t run servers, we don’t collect analytics, and we never see what you type.</p>
+          <p>DeftKey is an iPhone keyboard. <strong>It never goes online.</strong> Neither the app nor the keyboard contains any internet code, so what you type stays on your iPhone. We don’t run servers, we don’t collect analytics, and we never see what you type.</p>
+          <p>You can check this yourself: turn on <em>App Privacy Report</em> in Settings › Privacy &amp; Security, which lists the websites each app contacts.</p>
+          <p class="fine">This describes build 11 and later. <a href="#earlier-betas">Earlier beta versions</a> could go online in two cases.</p>
         </section>
 
         <h2 id="on-your-iphone">What the keyboard does on your iPhone</h2>
@@ -58,32 +60,36 @@
           <li>where your thumbs land on each key, and how you swipe</li>
         </ul>
         <p>Once a month the keyboard also keeps a copy of this data on your iPhone (the last three copies), so you can go back to an earlier one in the DeftKey app if suggestions ever feel worse.</p>
-        <p>This data never leaves the device. The keyboard has no network code at all. It never sees passwords or phone numbers, because iOS always switches to the system keyboard in those fields.</p>
+        <p>Words you type on web pages, in address bars or in search boxes are never saved. DeftKey never sees passwords or phone numbers, because iOS always switches to the system keyboard in those fields.</p>
+        <p>DeftKey never sends this data anywhere. If you back up your iPhone, to iCloud or to a computer, your backup includes it, as it does for other apps, so a new iPhone can start with what DeftKey learned.</p>
 
         <h2 id="imports">Words you import (optional)</h2>
         <p>You can teach DeftKey your vocabulary in the DeftKey app:</p>
         <ul>
           <li><strong>Contacts.</strong> iOS gives keyboards your contacts’ names directly. DeftKey doesn’t ask for access to your Contacts and never sees any other contact details.</li>
           <li><strong>WhatsApp chats and text files</strong> that you export and share to DeftKey yourself.</li>
-          <li><strong>Gmail.</strong> If you tap <em>Import from Gmail</em>, DeftKey asks Google for read-only access to your mail. It downloads your <strong>sent</strong> messages straight from Google to your iPhone, then signs out and revokes that access.</li>
+          <li><strong>Gmail.</strong> You ask Google for a copy of your sent mail with <a href="https://takeout.google.com">Google Takeout</a>, in your browser, and pick the downloaded file in DeftKey. DeftKey never signs in to your Google account.</li>
         </ul>
-        <p>The DeftKey app reads imported text once, on your iPhone, to count which words you use and in what order. From Gmail, it also counts the names of the people you sent mail to, so those names come up first when you type them. It saves only those counts, never the messages themselves. Nothing you import is sent to us or anyone else.</p>
-        <p id="google-user-data"><strong>Google user data.</strong> DeftKey’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Gmail data is used only to build the word and name counts above, on your device. It isn’t transferred to anyone, used for ads, or read by people.</p>
-
-        <h2 id="languages">Languages you download (optional)</h2>
-        <p>If you tap <em>Get</em> next to a language such as Hinglish, the DeftKey app downloads that language’s word list from samay.llc and keeps it on your iPhone, where the keyboard reads it. The request carries nothing about you or what you type. samay.llc is hosted by GitHub Pages, which, like any web host, may log the IP address a request came from; we don’t receive those logs. <em>Remove</em> deletes the word list from your iPhone.</p>
+        <p>The DeftKey app reads imported text once, on your iPhone, to count which words you use and in what order. From sent mail, it also counts the names of the people you sent mail to, so those names come up first when you type them. It saves only those counts, never the messages themselves. Nothing you import is sent to us or anyone else.</p>
 
         <h2 id="full-access">“Allow Full Access”</h2>
-        <p>DeftKey works fully without Full Access. If you turn Full Access on, the keyboard can play haptics on some iOS versions and share what it learns while you type with the DeftKey app on the same iPhone, so the app can show recent autocorrections. Full Access isn’t used to send anything off your device.</p>
+        <p>Typing, autocorrect and swiping work without Full Access. If you turn Full Access on, the keyboard can play haptics, open the DeftKey app, and share what it learns while you type with the DeftKey app on the same iPhone, so the app can show recent autocorrections. iOS warns that keyboards with Full Access can send what you type to their developer. DeftKey can’t: it has no internet code.</p>
 
         <h2 id="purchases">Purchases</h2>
-        <p>Apple processes any purchase. We receive no payment details and nothing that identifies you.</p>
+        <p>Apple’s App Store processes any purchase. We receive no payment details and nothing that identifies you.</p>
 
         <h2 id="feedback">Feedback</h2>
-        <p>If you email us using <em>Send Feedback</em>, we receive your message, your email address, and the app version, iOS version and iPhone model that the email includes. We use them only to reply and to fix problems.</p>
+        <p><em>Send Feedback</em> opens a draft in your own mail app. If you send it, we receive your message, your email address, and the app version, iOS version and iPhone model that the email includes. We use them only to reply and to fix problems.</p>
 
         <h2 id="deleting">Deleting your data</h2>
-        <p>In the DeftKey app, <em>Reset What the Keyboard Learned</em> clears what the keyboard learned while you typed, including its monthly copies. <em>Teach it your words</em> lets you delete imported word counts. Deleting the app removes everything.</p>
+        <p>In the DeftKey app, <em>Erase Everything It Learned</em> clears what the keyboard learned while you typed, including its monthly copies. <em>Learn Your Words</em> lets you delete imported word counts. Deleting the app removes everything.</p>
+
+        <h2 id="earlier-betas">Earlier beta versions</h2>
+        <p>Build 10 and older could go online in two cases, and only when you asked. Updating in TestFlight removes both.</p>
+        <ul>
+          <li id="google-user-data"><strong>Import from Gmail</strong> asked Google for read-only access, downloaded your <strong>sent</strong> messages straight from Google to your iPhone, then revoked that access. Gmail data was used only to build the word and name counts above, on your device. It wasn’t transferred to anyone, used for ads, or read by people. DeftKey’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+          <li id="languages"><strong>Language downloads</strong>, such as Hinglish, fetched a word list from samay.llc. The request carried nothing about you or what you type. samay.llc is hosted by GitHub Pages, which, like any web host, may log the IP address a request came from; we don’t receive those logs.</li>
+        </ul>
 
         <h2 id="children">Children</h2>
         <p>DeftKey doesn’t knowingly collect any personal information from anyone, including children.</p>
